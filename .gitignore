@@ -1,0 +1,55 @@
+# -------------------------
+# Python cache files
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Model checkpoints & weights (auto-generated, large)
+nlp-aat-demo/checkpoint-*/
+*.safetensors
+*.bin
+*.ckpt
+*.pth
+*.pt
+
+# Tokenizers & vocab (can be regenerated)
+tokenizer.json
+tokenizer_config.json
+special_tokens_map.json
+vocab.txt
+
+# Training/experiment logs & outputs
+logs/
+wandb/
+runs/
+outputs/
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables / secrets
+*.env
+*.secret
+
+# Packaging & build artifacts
+build/
+dist/
+*.egg-info/
+
+# Cache folders
+.cache/

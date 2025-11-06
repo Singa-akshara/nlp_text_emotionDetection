@@ -1,0 +1,6 @@
+transformers>=4.30.0
+datasets>=2.8.0
+evaluate>=0.4.0
+scikit-learn
+sentencepiece
+# torch intentionally omitted here — install below using the CPU wheel command
